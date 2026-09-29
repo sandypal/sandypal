@@ -1,46 +1,136 @@
-# Hi, I'm Sandeep Kumar 👋
+# 💫 About Me
 
 ### Full-Stack Developer | WordPress Custom Plugin Specialist
 
-I’m a Full-Stack Developer with **10+ years of experience** building web applications, WordPress solutions, LMS platforms, WooCommerce systems, and custom business applications.
+👋 I'm **Sandeep Kumar**, a Full-Stack Developer with **10+ years of web development experience**, with a strong specialization in **WordPress and PHP**.
 
-My strongest area is **WordPress and PHP**, where I specialize in building custom plugins, WooCommerce solutions, LMS platforms, integrations, and backend systems.
+🧩 I specialize in building **custom WordPress plugins**, WooCommerce solutions, LearnDash LMS platforms, reporting dashboards, API integrations, and custom business workflows.
 
-Alongside WordPress, I'm building modern full-stack applications using **React, Next.js, Node.js, NestJS, and PostgreSQL**.
+🚀 Alongside WordPress, I'm building modern full-stack applications using **React, Next.js, Node.js, NestJS, and PostgreSQL**.
+
+📦 I also build and maintain my own WordPress plugins. One of my open-source projects is **Icode Mail Logger**, a WordPress plugin for logging, inspecting, debugging, and managing outgoing WordPress emails.
+
+👨‍💻 I work as a freelance developer on [**Upwork**](https://www.upwork.com/freelancers/~011b6aa5950808f488), helping businesses, agencies, and teams build custom web solutions.
+
+🎯 My current focus is combining my **WordPress/PHP experience with modern full-stack development** to build complete web applications and SaaS products.
+
+🤝 I'm open to collaborating on **full-stack applications, SaaS products, LMS platforms, custom WordPress plugins, and long-term development partnerships**.
+
+🌱 Currently deepening my knowledge of **system design, backend architecture, scalability, caching, reliability, NestJS, Node.js, and PostgreSQL** through real-world projects.
+
+💬 Ask me about **WordPress, custom plugin development, LearnDash, WooCommerce, React, Next.js, Node.js, REST APIs, or WordPress + modern JavaScript architectures**.
+
+⚡ Fun fact: I can debug a complex WordPress bug with the same focus as I solve a Rubik's Cube — fast, precise, and with a smile 😄
 
 ---
 
-## 🚀 What I Build
+# 🚀 Featured Projects
 
-### Full-Stack Applications
+## 📧 Icode Mail Logger
 
-* React & Next.js applications
-* Node.js & NestJS backends
-* REST APIs
+**An open-source WordPress plugin built by me for logging and debugging outgoing WordPress emails.**
+
+I built Icode Mail Logger to make it easier for developers and site owners to understand what emails their WordPress websites are sending and troubleshoot email-related issues.
+
+### Key Features
+
+* 📩 Log outgoing WordPress emails
+* 🔍 Search and filter email logs
+* 👨‍💻 Developer call-stack inspection
+* 🔄 Resend emails
+* 🧪 Sandbox mode
+* 🗄️ Optimized email log storage
+* 🧹 Automatic log cleanup
+* 📊 Email inspection and debugging
+
+🔗 **[View Icode Mail Logger on WordPress.org](https://wordpress.org/plugins/icode-mail-logger/)**
+
+---
+
+## 🎓 Tutor Marketplace
+
+**Full-stack marketplace application — currently in development**
+
+**Tech:** Next.js · NestJS · PostgreSQL
+
+I'm building this project to apply real-world full-stack and system-design concepts.
+
+### Areas I'm working on
+
 * Authentication & authorization
-* PostgreSQL applications
-* Admin dashboards
-* SaaS applications
-* Marketplace platforms
-* Business management systems
+* Role-based access
+* Tutor & student workflows
+* Booking system
+* REST APIs
+* Database architecture
+* Payments
+* Reporting
+* Scalability
+* Caching
+* Reliability
 
-### WordPress Development
+---
+
+## 🌐 Headless WordPress
+
+Building modern applications where **WordPress acts as the CMS/backend and Next.js handles the frontend**.
+
+**WordPress + Next.js + REST API**
+
+This approach allows me to combine my WordPress experience with modern React-based application development.
+
+---
+
+# 🧩 WordPress Plugin Specialization
+
+WordPress is still one of my strongest areas.
+
+I build **custom plugins from scratch** for requirements that go beyond standard plugin configuration.
+
+### Areas I work with
 
 * Custom WordPress Plugins
-* Custom WordPress Themes
-* WooCommerce Development
-* LearnDash LMS
+* PHP / OOP PHP
+* WordPress Hooks & Filters
+* REST API
+* AJAX
+* Custom Admin Interfaces
+* Custom Database Solutions
+* WooCommerce
+* LearnDash
 * ACF / ACF Pro
 * Custom Post Types & Taxonomies
-* WordPress REST API
-* AJAX-based functionality
-* Third-party API integrations
-* Custom WordPress Admin Interfaces
-* Performance & security improvements
+* User Roles & Capabilities
+* Third-party API Integrations
+* Payment Gateway Integrations
+* Email & Notification Systems
+* LMS Reporting
+* Custom Business Workflows
 
 ---
 
-## 🛠️ Tech Stack
+# 🎓 LMS & LearnDash
+
+I have extensive experience building and customizing **LearnDash-based LMS platforms**.
+
+### Experience includes
+
+* Course management
+* Student dashboards
+* Instructor dashboards
+* Progress reporting
+* Quiz systems
+* Custom reporting
+* WooCommerce course purchasing
+* Membership systems
+* Custom LMS workflows
+* API integrations
+
+---
+
+# 💻 Full-Stack Development
+
+I'm expanding my development work beyond WordPress into modern full-stack applications.
 
 ### Frontend
 
@@ -52,165 +142,32 @@ Alongside WordPress, I'm building modern full-stack applications using **React, 
 
 ### Backend
 
-* PHP
 * Node.js
 * NestJS
+* PHP
 * Laravel
-
-### WordPress
-
-* WordPress
-* WooCommerce
-* LearnDash
-* ACF / ACF Pro
-* Gutenberg
-* Elementor
-* BuddyBoss
-* WordPress REST API
 
 ### Databases
 
-* MySQL
 * PostgreSQL
+* MySQL
 
-### Tools & Infrastructure
+### APIs & Architecture
 
-* Git & GitHub
 * REST APIs
-* AJAX
-* Docker
-* cPanel
-* Cloudflare
-* Payment Gateway Integrations
-* Third-party API Integrations
-
----
-
-# ⭐ Featured Projects
-
-## 📧 Icode Mail Logger
-
-**My own open-source WordPress plugin for logging and debugging outgoing WordPress emails.**
-
-I built Icode Mail Logger to make it easier for developers and site owners to understand what emails their WordPress website is sending and troubleshoot email-related issues.
-
-### Key Features
-
-* Log outgoing WordPress emails
-* Search and filter email logs
-* Inspect email content and details
-* Developer Inspector with originating file and call stack
-* Resend emails
-* Sandbox mode for development/staging
-* Automatic log cleanup
-* Optimized database architecture
-* GZIP-compressed email payload storage
-* Lightweight admin interface
-
-**Built with:** PHP · WordPress · MySQL · Alpine.js · Vanilla CSS
-
-🔗 **[View Icode Mail Logger on WordPress.org](https://wordpress.org/plugins/icode-mail-logger/)**
-
-This is a project I'm actively improving based on real-world WordPress development and debugging requirements.
-
----
-
-## 🎓 Tutor Marketplace
-
-A full-stack marketplace platform connecting tutors and students.
-
-**Tech:** Next.js · NestJS · PostgreSQL
-
-Currently building this project to explore real-world full-stack architecture, including:
-
 * Authentication
-* Role-based access
-* Tutor profiles
-* Course/subject management
-* Booking workflows
-* Payments
-* Reporting
+* Authorization
+* API integrations
 * Database design
-* API architecture
-* Scalability
+* Backend architecture
 
 ---
 
-## 🎓 LearnDash LMS Solutions
+# 🧠 Current Learning & Focus
 
-Custom LMS solutions built around WordPress and LearnDash.
+I'm currently going deeper into **software architecture and system design** while building real projects.
 
-Experience includes:
-
-* Course & student management
-* Custom dashboards
-* Progress reporting
-* Quiz systems
-* Instructor workflows
-* WooCommerce course purchasing
-* Custom integrations
-* Membership systems
-* Custom reporting
-
----
-
-## 🛒 WooCommerce Custom Development
-
-Custom WooCommerce functionality for complex business requirements.
-
-Examples include:
-
-* Custom product workflows
-* Dynamic pricing
-* Custom checkout functionality
-* Payment integrations
-* Order automation
-* Custom admin tools
-* PDF/document generation
-* Email automation
-* Third-party API integrations
-
----
-
-## 🌐 Headless WordPress
-
-Building modern websites using **WordPress as a CMS with Next.js as the frontend**.
-
-This combines WordPress's powerful content management capabilities with a modern JavaScript frontend.
-
-**WordPress + Next.js + REST API**
-
----
-
-# 🧩 WordPress Plugin Development
-
-One of my main specialties is building **custom WordPress plugins from scratch**.
-
-I focus on creating maintainable plugins using proper PHP architecture rather than putting everything into theme files or a collection of small snippets.
-
-### Areas I Work With
-
-* Object-Oriented PHP
-* Namespaces
-* Autoloading
-* WordPress Hooks
-* Actions & Filters
-* AJAX
-* REST API
-* Custom Admin Pages
-* Custom Database Tables
-* WP-Cron
-* User Meta & Options
-* WooCommerce APIs
-* WordPress security
-* Nonces & capability checks
-* Data validation and sanitization
-
----
-
-# 🧠 Currently Learning & Improving
-
-I'm currently focusing on becoming a stronger full-stack engineer by going deeper into:
+### Current focus
 
 * System Design
 * Backend Architecture
@@ -221,91 +178,40 @@ I'm currently focusing on becoming a stronger full-stack engineer by going deepe
 * API Design
 * Authentication & Authorization
 * SaaS Architecture
-* Next.js
 * NestJS
 * PostgreSQL
+* Next.js
 
-I prefer learning these concepts by applying them to real-world projects rather than studying theory alone.
-
----
-
-# 💼 Professional Experience
-
-I have **10+ years of experience in web development**, with a strong foundation in WordPress and PHP.
-
-Over the years I've worked on:
-
-* Custom WordPress websites
-* Custom plugins
-* WooCommerce stores
-* LMS platforms
-* Membership websites
-* Business dashboards
-* API integrations
-* Payment integrations
-* Custom web applications
-
-I'm now combining that experience with modern JavaScript and backend technologies to build complete full-stack applications.
+I prefer learning these concepts by applying them to **real-world applications** rather than studying theory alone.
 
 ---
 
-# 🔭 My Current Direction
+# 🌐 Socials
 
-My goal is to combine my **deep WordPress/PHP experience** with modern full-stack development.
+[![Upwork](https://img.shields.io/badge/Upwork-%2300B22D.svg?style=for-the-badge\&logo=upwork\&logoColor=white)](https://www.upwork.com/freelancers/~011b6aa5950808f488)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/sandeep-pal-1987a765)
+[![Stack Overflow](https://img.shields.io/badge/Stackoverflow-FE7A16?style=for-the-badge\&logo=stack-overflow\&logoColor=white)](https://stackoverflow.com/users/3946485)
+[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge\&logo=Twitter\&logoColor=white)](https://twitter.com/sandykpal)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge\&logo=instagram\&logoColor=white)](https://instagram.com/sandypal12)
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge\&logo=facebook\&logoColor=white)](https://facebook.com/imsandypal)
 
-```text
-                 FULL-STACK DEVELOPMENT
-                         │
-          ┌──────────────┴──────────────┐
-          │                             │
-       Frontend                      Backend
-          │                             │
-    React / Next.js              Node / NestJS
-          │                             │
-          └──────────────┬──────────────┘
-                         │
-                    PostgreSQL
-                         │
-                  REST APIs / Auth
-                         │
-                  Web Apps / SaaS
-                         │
-          ┌──────────────┴──────────────┐
-          │                             │
-      WordPress                    Integrations
-          │                             │
- Custom Plugins / PHP          WooCommerce / APIs
- LearnDash / ACF
-```
+
+# 📊 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=sandypal\&theme=default\&hide_border=false\&include_all_commits=false\&count_private=false)
+
+![](https://github-readme-streak-stats.herokuapp.com/?user=sandypal\&theme=default\&hide_border=false)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=sandypal\&theme=default\&hide_border=false\&include_all_commits=false\&count_private=false\&layout=compact)
 
 ---
 
-# 🤝 Let's Connect
+### ✍️ Random Dev Quote
 
-I'm interested in working on:
-
-* Full-stack web applications
-* SaaS products
-* WordPress custom plugin development
-* WooCommerce projects
-* LMS platforms
-* API integrations
-* Business automation systems
-* React / Next.js applications
-* Custom backend systems
-
-If you have an interesting project or want to collaborate, feel free to connect.
+![](https://quotes-github-readme.vercel.app/api?type=horizontal\&theme=light)
 
 ---
 
-### ⭐ Thanks for visiting my profile!
+[![](https://visitcount.itsvg.in/api?id=sandypal\&icon=5\&color=0)](https://visitcount.itsvg.in)
 
-I build with **WordPress when WordPress is the right tool** and use **modern full-stack technologies when a custom application needs them.**
-
-## 🌐 Socials:
-[![Upwork](https://img.shields.io/badge/Upwork-%2300B22D.svg?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~011b6aa5950808f488)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sandeep-pal-1987a765)  
-[![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/3946485)  
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/sandykpal)  
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sandypal12)  
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/imsandypal)
+<!-- Proudly created with GPRM (https://gprm.itsvg.in) -->
