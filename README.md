@@ -26,6 +26,8 @@
 
 # 🚀 Featured Projects
 
+Radiqo.app : Live Online Radio Station Directory https://radiqo.app
+
 ## 📧 Icode Mail Logger
 
 **An open-source WordPress plugin built by me for logging and debugging outgoing WordPress emails.**
